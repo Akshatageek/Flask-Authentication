@@ -1,6 +1,7 @@
 Flask==3.1.1
 Flask-SQLAlchemy==3.1.1
 bcrypt==5.0.0
+gunicorn==21.2.0
 grpcio-status==1.71.2
 h11==0.16.0
 h5py==3.15.1
